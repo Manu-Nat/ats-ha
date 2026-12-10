@@ -132,3 +132,5 @@ Apri una issue su GitHub descrivendo versione di Home Assistant, versione dell'i
 ## Crediti
 
 Accesso automatico e rinnovo della sessione adattati da [EnrCol/ha-ats](https://github.com/EnrCol/ha-ats) (MIT), fork di questo progetto.
+
+Un ringraziamento speciale a [EnrCol](https://github.com/EnrCol): grazie al suo lavoro e al suo fork ho potuto risolvere e migliorare anche il rinnovo automatico della sessione in questo repository.

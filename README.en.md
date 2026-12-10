@@ -132,3 +132,5 @@ Open a GitHub issue with your Home Assistant version, the integration version an
 ## Credits
 
 Automatic login and session renewal adapted from [EnrCol/ha-ats](https://github.com/EnrCol/ha-ats) (MIT), a fork of this project.
+
+Special thanks to [EnrCol](https://github.com/EnrCol): thanks to his work and fork, I was also able to fix and improve automatic session renewal in this repository.
