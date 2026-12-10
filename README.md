@@ -129,8 +129,11 @@ L'intervallo di aggiornamento è in minuti (da 5 a 1440, predefinito 60).
 
 Apri una issue su GitHub descrivendo versione di Home Assistant, versione dell'integrazione e l'errore del log, **senza** cookie né codici dell'account.
 
-## Crediti
+## Ringraziamenti
 
-Accesso automatico e rinnovo della sessione adattati da [EnrCol/ha-ats](https://github.com/EnrCol/ha-ats) (MIT), fork di questo progetto.
-
-Un ringraziamento speciale a [EnrCol](https://github.com/EnrCol): grazie al suo lavoro e al suo fork ho potuto risolvere e migliorare anche il rinnovo automatico della sessione in questo repository.
+Un ringraziamento speciale a [EnrCol](https://github.com/EnrCol)
+per il suo fork [EnrCol/ha-ats](https://github.com/EnrCol/ha-ats)
+e per il lavoro svolto sull'accesso automatico e sul rinnovo
+della sessione. Il suo contributo mi ha permesso di individuare
+e correggere anche il rinnovo automatico in questo progetto.
+Grazie per aver condiviso il tuo lavoro con la community.

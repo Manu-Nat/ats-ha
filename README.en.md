@@ -129,8 +129,11 @@ The update interval is in minutes (5 to 1440, default 60).
 
 Open a GitHub issue with your Home Assistant version, the integration version and the log error, **without** cookies or account codes.
 
-## Credits
+## Acknowledgements
 
-Automatic login and session renewal adapted from [EnrCol/ha-ats](https://github.com/EnrCol/ha-ats) (MIT), a fork of this project.
-
-Special thanks to [EnrCol](https://github.com/EnrCol): thanks to his work and fork, I was also able to fix and improve automatic session renewal in this repository.
+Special thanks to [EnrCol](https://github.com/EnrCol)
+for his fork [EnrCol/ha-ats](https://github.com/EnrCol/ha-ats)
+and for his work on automatic login and session renewal.
+His contribution allowed me to identify the solution and
+fix the automatic session renewal in this project as well.
+Thank you for sharing your work with the community.
